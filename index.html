@@ -2,364 +2,66 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mohamed Ahmed Fawzy · AI & Python Developer</title>
-<meta name="description" content="Computer Science student building AI-powered systems with Python: food rescue routing with A*, ontology-driven IT help desk, and machine learning.">
-<meta property="og:title" content="Mohamed Ahmed Fawzy · AI & Python Developer">
-<meta property="og:description" content="Computer Science student building intelligent systems that solve real problems.">
-<meta property="og:image" content="https://mohamed-233.github.io/assets/smart-it.jpg">
-<meta name="theme-color" content="#070b10">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohamed Ahmed: AI and Python developer</title>
+<meta name="description" content="Mohamed Ahmed, AI and Python developer. A portfolio you travel through: skills, projects inside a watch, and the inside of a robot's head.">
+<link rel="canonical" href="https://mohamed-233.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mohamed-233.github.io/">
+<meta property="og:title" content="Mohamed Ahmed: AI and Python developer">
+<meta property="og:description" content="Skills, projects inside a watch, and the inside of a robot's head. A portfolio you travel through.">
+<meta property="og:image" content="https://mohamed-233.github.io/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mohamed Ahmed, AI and Python developer">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23050408' stroke='%236a35ff' stroke-width='5'/%3E%3C/svg%3E">
 <style>
-:root{
-  --bg:#070b10;--panel:#0d131b;--panel-2:#111a24;--line:#1c2733;--text:#e6edf3;--muted:#8b98a7;
-  --cyan:#42d9ff;--ice:#a6f1ff;--violet:#7b61ff;--ok:#27c93f;
-  --mono:'JetBrains Mono',ui-monospace,Consolas,monospace;--sans:'Space Grotesk',system-ui,sans-serif;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
-  background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);
-  background-size:28px 28px;mask-image:radial-gradient(ellipse at 30% 20%,#000 30%,transparent 75%)}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1160px,92vw);margin:0 auto;position:relative;z-index:1}
-:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:6px}
-
-/* nav */
-nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(12px);background:rgba(7,11,16,.72);border-bottom:1px solid rgba(28,39,51,.6)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-family:var(--mono);font-weight:700;font-size:15px}
-.logo b{color:var(--cyan)}
-.logo i{font-style:normal;color:var(--violet)}
-nav ul{display:flex;gap:28px;list-style:none;font-size:15px;color:var(--muted)}
-nav ul a:hover{color:var(--text)}
-
-/* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center;min-height:calc(100vh - 64px);padding:40px 0 64px}
-.stage{position:relative;aspect-ratio:660/810;width:100%;max-width:560px;justify-self:center}
-.stage::after{content:"";position:absolute;inset:8% 4% 0;z-index:-1;background:radial-gradient(closest-side,rgba(66,217,255,.13),transparent);filter:blur(10px)}
-#portrait{width:100%;height:100%;display:block;touch-action:pan-y;cursor:crosshair}
-.hint{position:absolute;left:50%;bottom:-30px;transform:translateX(-50%);font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap;display:flex;gap:8px;align-items:center;transition:opacity .6s}
-.hint::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan);animation:pulse 1.6s infinite}
-@keyframes pulse{50%{opacity:.25}}
-.eyebrow{font-family:var(--mono);font-size:14px;color:var(--cyan);margin-bottom:18px}
-.eyebrow span{color:var(--muted)}
-h1{font-size:clamp(44px,6vw,76px);line-height:1.02;letter-spacing:-.03em;font-weight:700}
-h1 .grad{background:linear-gradient(100deg,#fff 10%,var(--ice) 45%,var(--cyan) 70%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{margin-top:22px;font-size:19px;color:#b8c4d0;max-width:520px}
-.lead strong{color:var(--text);font-weight:600}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.btn{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 22px;border-radius:12px;font-weight:600;font-size:15px;border:1px solid var(--line);background:var(--panel);transition:transform .2s,border-color .2s,background .2s}
-.btn:hover{transform:translateY(-2px);border-color:#2b3a4a}
-.btn.primary{background:var(--cyan);color:#04121a;border-color:var(--cyan)}
-.btn.primary:hover{background:#7ae6ff}
-.btn svg{width:18px;height:18px}
-.term{margin-top:40px;font-family:var(--mono);font-size:13.5px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;max-width:520px;color:#9fb0c0}
-.term .p{color:var(--cyan)}.term .h{color:var(--violet)}
-.term .cur{display:inline-block;width:8px;height:15px;background:var(--cyan);vertical-align:-2px;animation:pulse 1s steps(1) infinite}
-
-/* sections */
-section{padding:110px 0}
-.sec-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:48px;flex-wrap:wrap}
-.tag{font-family:var(--mono);font-size:13px;color:var(--cyan);margin-bottom:10px}
-h2{font-size:clamp(32px,4vw,48px);letter-spacing:-.025em;line-height:1.1}
-.sec-head p{color:var(--muted);max-width:420px}
-
-/* stats */
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.stat{background:var(--panel);padding:28px}
-.stat b{display:block;font-family:var(--mono);font-size:36px;font-weight:700;color:#fff;letter-spacing:-.02em}
-.stat span{color:var(--muted);font-size:15px}
-
-/* projects */
-.project{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:center;padding:36px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(180deg,var(--panel),rgba(13,19,27,.6));margin-bottom:28px}
-.project:nth-child(even){grid-template-columns:1fr 1.15fr}
-.project:nth-child(even) .shot{order:2}
-.shot{border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/10;background:#0a0f15}
-.shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
-.project:hover .shot img{transform:scale(1.03)}
-.num{font-family:var(--mono);font-size:13px;color:var(--muted)}
-.project h3{font-size:30px;letter-spacing:-.02em;margin:8px 0 12px}
-.project p{color:#b8c4d0}
-.project .key{margin-top:16px;padding-left:14px;border-left:2px solid var(--cyan);color:var(--text);font-size:15px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.chip{font-family:var(--mono);font-size:12.5px;padding:5px 10px;border-radius:8px;background:var(--panel-2);border:1px solid var(--line);color:#c9d6e2}
-.links{display:flex;gap:18px;margin-top:22px;font-weight:600;font-size:15px}
-.links a{color:var(--cyan);display:inline-flex;gap:6px;align-items:center}
-.links a:hover{text-decoration:underline;text-underline-offset:4px}
-
-/* stack */
-.stack{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px}
-.card h4{font-family:var(--mono);font-size:14px;color:var(--cyan);font-weight:600;margin-bottom:16px}
-.card .chips{margin-top:0}
-
-/* contact */
-.contact{text-align:center;padding:90px 24px;border:1px solid var(--line);border-radius:24px;background:radial-gradient(ellipse at 50% 0%,rgba(66,217,255,.12),transparent 60%),var(--panel)}
-.contact h2{max-width:640px;margin:0 auto}
-.contact p{color:var(--muted);margin:16px auto 32px;max-width:480px}
-.contact .cta{justify-content:center}
-footer{padding:40px 0 56px;color:var(--muted);font-family:var(--mono);font-size:13px;text-align:center}
-
-/* reveal */
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
-.reveal.in{opacity:1;transform:none}
-
-@media (max-width:900px){
-  nav ul{display:none}
-  .hero{grid-template-columns:1fr;gap:28px;min-height:0;padding-top:24px}
-  .stage{max-width:420px;margin-bottom:30px}
-  .project,.project:nth-child(even){grid-template-columns:1fr;padding:22px;gap:24px}
-  .project:nth-child(even) .shot{order:0}
-  .stats,.stack{grid-template-columns:1fr}
-  section{padding:80px 0}
-}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .reveal{opacity:1;transform:none;transition:none}
-  .hint::before,.term .cur{animation:none}
-}
+  html, body { background: #050408; } html.wait { overflow: hidden; }
+  #load { position: fixed; z-index: 50; inset: 0; display: grid; place-content: center; justify-items: center; gap: 22px; background: radial-gradient(60% 65% at 50% 48%, #1d0b3c 0%, #0b0616 55%, #050408 100%) #050408; transition: opacity .7s ease-out, visibility 0s .7s; touch-action: none; }
+  #load b { font: 800 clamp(34px, 9vw, 72px)/1 'Big Shoulders Display', Impact, sans-serif; color: #e6e0f2; opacity: 0; transition: opacity .5s; } #load b.on { opacity: 1; }
+  #load div { width: min(56vw, 260px); height: 3px; border-radius: 2px; overflow: hidden; background: rgb(255 255 255 / .14); } #load i { display: block; height: 100%; background: #8f63ff; transform: scaleX(.02); transform-origin: 0 0; transition: transform 1.1s cubic-bezier(.2, .7, .3, 1); }
+  #enter { grid-area: 2 / 1; min-width: 168px; min-height: 54px; padding: 0 30px; border: 0; border-radius: 8px; background: #8a5bff; color: #0a0414; font: 500 18px/1 Alexandria, system-ui, sans-serif; cursor: pointer; } #enter:not([hidden]) { animation: arrive .6s cubic-bezier(.16, 1, .3, 1); } #enter:hover { background: #a27dff; } #enter:focus-visible { outline: 3px solid #cdbcff; outline-offset: 4px; } #load.ready div { visibility: hidden; } #load > div { grid-area: 2 / 1; align-self: center; } @keyframes arrive { from { opacity: 0; transform: translateY(10px); } } @media (prefers-reduced-motion: reduce) { #enter:not([hidden]) { animation: none; } }
+  html:not(.wait) #load { opacity: 0; visibility: hidden; }
 </style>
+<script>
+  // everything loads behind this screen; the site opens when it is ready to run smoothly
+  history.scrollRestoration = 'manual'; document.documentElement.classList.add('wait'); window.loading = { at: 0, step(x) { if (x <= this.at) return; this.at = x; const i = document.querySelector('#load i'); if (i) i.style.transform = `scaleX(${x})`; }, end() { document.documentElement.classList.remove('wait'); setTimeout(() => document.getElementById('load')?.remove(), 1200); } };
+</script>
+<link rel="preload" href="./fonts/Alexandria-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./journey.css?v=38">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","./journey.js":"./journey.js?v=38","./portrait.js":"./portrait.js?v=38","./net.js":"./net.js?v=38","./watch.js":"./watch.js?v=38","./worlds.js":"./worlds.js?v=38","./movement.js":"./movement.js?v=38","./merge.js":"./merge.js?v=38","./finale.js":"./finale.js?v=38","./contact.js":"./contact.js?v=38","./mind.js":"./mind.js?v=38","./sound.js":"./sound.js?v=38"}}</script>
+<link rel="modulepreload" href="./vendor/three.module.min.js">
+<link rel="modulepreload" href="./journey.js?v=38">
+<link rel="modulepreload" href="./portrait.js?v=38">
+<link rel="modulepreload" href="./net.js?v=38">
+<link rel="modulepreload" href="./watch.js?v=38">
+<link rel="modulepreload" href="./worlds.js?v=38">
+<link rel="modulepreload" href="./movement.js?v=38">
+<link rel="modulepreload" href="./merge.js?v=38">
+<link rel="modulepreload" href="./finale.js?v=38">
+<link rel="modulepreload" href="./contact.js?v=38">
+<link rel="modulepreload" href="./mind.js?v=38">
+<link rel="preload" href="./assets/me3d-depth.bin" as="fetch" crossorigin>
+<link rel="preload" href="./assets/head-back.bin" as="fetch" crossorigin>
+<script>
+  // a dropped connection while loading: try once more by itself instead of leaving the page empty
+  { const again = () => { if (window.journey || sessionStorage.again) return; sessionStorage.again = 1; setTimeout(() => location.reload(), 400); }; addEventListener('unhandledrejection', again); addEventListener('error', again, true); }
+</script>
 </head>
 <body>
-
-<nav>
-  <div class="wrap">
-    <a class="logo" href="#top" aria-label="Home"><b>mohamed</b><i>@</i>dev<span style="color:var(--muted)">:~$</span></a>
-    <ul>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#stack">Stack</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
-</nav>
-
-<main id="top">
-  <div class="wrap hero">
-    <div class="stage">
-      <canvas id="portrait" aria-label="Portrait of Mohamed made of code characters that move away from the cursor" role="img"></canvas>
-      <div class="hint" id="hint">move your cursor over the portrait</div>
-    </div>
-
-    <div class="hero-text">
-      <div class="eyebrow">// computer science student <span>· Egypt</span></div>
-      <h1>Mohamed<br><span class="grad">Ahmed Fawzy</span></h1>
-      <p class="lead">AI &amp; Python developer. I build <strong>intelligent systems that solve real problems</strong>: route planning, knowledge reasoning and machine learning, shipped as working apps.</p>
-      <div class="cta">
-        <a class="btn primary" href="#projects">View projects
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
-        <a class="btn" href="https://github.com/Mohamed-233" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>GitHub</a>
-        <a class="btn" href="https://www.linkedin.com/in/mohamed-ahmed-540631438/" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2ZM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2ZM7.1 20.5H3.5V9h3.6v11.5ZM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0Z"/></svg>LinkedIn</a>
-      </div>
-      <div class="term" aria-hidden="true">
-        <span class="p">mohamed</span><span style="color:var(--muted)">@</span><span class="h">github</span><span style="color:var(--muted)">:~$</span> <span id="typed"></span><span class="cur"></span>
-      </div>
-    </div>
-  </div>
-
-  <section id="numbers" style="padding-top:20px">
-    <div class="wrap">
-      <div class="stats reveal">
-        <div class="stat"><b>97.7%</b><span>test accuracy of the SVM that predicts mental health conditions</span></div>
-        <div class="stat"><b>400</b><span>A* routes checked against Dijkstra on every push to SaveBite</span></div>
-        <div class="stat"><b>0</b><span>hard-coded routing rules in the help desk: an ontology decides</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="projects">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div><div class="tag">// selected work</div><h2>Projects</h2></div>
-        <p>Three projects, each solving a concrete problem end to end, from data and algorithms to a working interface.</p>
-      </div>
-
-      <article class="project reveal">
-        <div class="shot"><img src="assets/savebite.jpg" alt="SaveBite route view: A* alternatives and turn-by-turn directions on the 3D map of Nasr City" loading="lazy"></div>
-        <div>
-          <div class="num">01 / FastAPI · React · Three.js</div>
-          <h3>SaveBite</h3>
-          <p>A food rescue platform for Nasr City, Cairo. Restaurants post surplus meals; SaveBite ranks charities by urgency, deadline and unmet demand, then plans the delivery.</p>
-          <p class="key">Hand-written A* on a real OpenStreetMap road graph, with one-way streets and turn restrictions.</p>
-          <div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">React</span><span class="chip">Three.js</span><span class="chip">A* search</span><span class="chip">OpenStreetMap</span><span class="chip">SQLite</span><span class="chip">Docker</span></div>
-          <div class="links"><a href="https://github.com/Mohamed-233/SaveBite" target="_blank" rel="noopener">View code →</a></div>
-        </div>
-      </article>
-
-      <article class="project reveal">
-        <div class="shot"><img src="assets/smart-it.jpg" alt="Smart IT Help Desk dashboard with an assistant robot, recent tickets and system status" loading="lazy"></div>
-        <div>
-          <div class="num">02 / Flask · Java · OWL · NumPy</div>
-          <h3>Smart IT Help Desk</h3>
-          <p>A university help desk where the ontology does the thinking. A student reports a problem and the HermiT reasoner infers the ticket's category, the support team and the solution, while a from-scratch cognitive layer reads the student's own words and explains every probability.</p>
-          <p class="key">Naive Bayes 98.3% accuracy, written from scratch. Routing changes by editing the ontology in Protégé.</p>
-          <div class="chips"><span class="chip">Flask</span><span class="chip">Java</span><span class="chip">OWL API</span><span class="chip">HermiT</span><span class="chip">Protégé</span><span class="chip">NumPy</span><span class="chip">Three.js</span></div>
-          <div class="links"><a href="https://github.com/Mohamed-233/Smart-IT-Help-Desk" target="_blank" rel="noopener">View code →</a></div>
-        </div>
-      </article>
-
-      <article class="project reveal">
-        <div class="shot"><img src="assets/mental-health.jpg" alt="Prediction form with name, age, gender and symptom checkboxes" loading="lazy"></div>
-        <div>
-          <div class="num">03 / Machine learning</div>
-          <h3>Mental Health Predictor</h3>
-          <p>Predicts a likely condition from 185 symptoms across 22 classes. Six models compared on the same split, with an interactive form that returns a prediction and its confidence.</p>
-          <p class="key">SVM 97.7% · KNN 97.6% · Random Forest 97.4% · XGBoost 97.0%</p>
-          <div class="chips"><span class="chip">scikit-learn</span><span class="chip">XGBoost</span><span class="chip">Pandas</span><span class="chip">Seaborn</span><span class="chip">Jupyter</span></div>
-          <div class="links"><a href="https://github.com/Mohamed-233/Mental-Health-Predictor" target="_blank" rel="noopener">View code →</a></div>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section id="stack" style="padding-top:40px">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div><div class="tag">// tools</div><h2>Stack</h2></div>
-        <p>What I reach for, grouped by what it is used for.</p>
-      </div>
-      <div class="stack">
-        <div class="card reveal"><h4>languages</h4><div class="chips"><span class="chip">Python</span><span class="chip">Java</span><span class="chip">JavaScript</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">SQL</span></div></div>
-        <div class="card reveal"><h4>ai &amp; data</h4><div class="chips"><span class="chip">scikit-learn</span><span class="chip">XGBoost</span><span class="chip">NumPy</span><span class="chip">Pandas</span><span class="chip">Matplotlib</span><span class="chip">Seaborn</span><span class="chip">Jupyter</span><span class="chip">OWL / Protégé</span></div></div>
-        <div class="card reveal"><h4>apps &amp; tools</h4><div class="chips"><span class="chip">FastAPI</span><span class="chip">Flask</span><span class="chip">React</span><span class="chip">Streamlit</span><span class="chip">SQLite</span><span class="chip">Maven</span><span class="chip">Git</span><span class="chip">GitHub Actions</span><span class="chip">VS Code</span></div></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="contact" style="padding-top:40px">
-    <div class="wrap">
-      <div class="contact reveal">
-        <div class="tag">// let's talk</div>
-        <h2>Open to internships and AI / data projects</h2>
-        <p>Have a problem that needs data, algorithms or a working prototype? Send me a message.</p>
-        <div class="cta">
-          <a class="btn primary" href="mailto:mano770088@gmail.com">Email me</a>
-          <a class="btn" href="https://www.linkedin.com/in/mohamed-ahmed-540631438/" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn" href="https://github.com/Mohamed-233" target="_blank" rel="noopener">GitHub</a>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer>mohamed@dev:~$ exit &nbsp;·&nbsp; © 2026 Mohamed Ahmed Fawzy</footer>
-
-<script>
-(() => {
-  const canvas = document.getElementById('portrait');
-  const ctx = canvas.getContext('2d');
-  const hint = document.getElementById('hint');
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (matchMedia('(pointer: coarse)').matches && hint) hint.textContent = 'touch the portrait';
-  const COLORS = [null,'#1d4256','#245a73','#2b7393','#3290bb','#3cb4e6','#52dcff','#a6f1ff','#f2feff'];
-  const SCRAMBLE = 'abcdefghijklmnopqrstuvwxyz0123456789{}[]()<>=+-*/;:.,_#$%&|!?';
-  let P = [], cols = 0, rows = 0, W = 0, H = 0, cw = 0, chh = 0, font = '', dpr = 1;
-  const ptr = { x: -9999, y: -9999, active: false, down: false };
-  let running = true, visible = true, t0 = performance.now();
-
-  function layout() {
-    const r = canvas.getBoundingClientRect();
-    dpr = Math.min(window.devicePixelRatio || 1, 2);
-    W = r.width; H = r.height;
-    canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    cw = Math.min(W / cols, (H / rows) * 0.6); chh = cw / 0.6;
-    const ox = (W - cw * cols) / 2, oy = (H - chh * rows) / 2;
-    font = `700 ${(chh * 0.92).toFixed(2)}px 'JetBrains Mono', Consolas, monospace`;
-    for (const p of P) { const hx = ox + p.c * cw, hy = oy + p.r * chh + chh * 0.8; p.dx = hx - p.hx; p.dy = hy - p.hy; p.hx = hx; p.hy = hy; p.x += p.dx; p.y += p.dy; }
-  }
-
-  function init(data) {
-    cols = data.cols; rows = data.rows;
-    for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
-      const lvl = +data.levels[r][c]; if (!lvl) continue;
-      P.push({ c, r, lvl, ch: data.chars[r][c], base: data.chars[r][c], hx: 0, hy: 0, x: 0, y: 0, vx: 0, vy: 0, glow: 0, tick: 0 });
-    }
-    P.sort((a, b) => a.lvl - b.lvl);
-    layout();
-    for (const p of P) {
-      if (reduce) { p.x = p.hx; p.y = p.hy; continue; }
-      const a = Math.random() * Math.PI * 2, d = 200 + Math.random() * 500;
-      p.x = W / 2 + Math.cos(a) * d; p.y = H / 2 + Math.sin(a) * d;
-      p.delay = (p.r / rows) * 900 + Math.random() * 500;
-    }
-    requestAnimationFrame(frame);
-  }
-
-  function frame(now) {
-    if (!running) return;
-    requestAnimationFrame(frame);
-    if (!visible) return;
-    const t = now - t0, R = Math.max(56, W * 0.12), R2 = R * R;
-    const force = ptr.down ? 2.4 : 1.4;
-    ctx.clearRect(0, 0, W, H);
-    ctx.font = font; ctx.textBaseline = 'alphabetic';
-    let lastColor = '';
-    const wave = ((t / 3800) % 1.4 - 0.2) * (W + H);
-    for (const p of P) {
-      if (p.delay !== undefined) {
-        if (t < p.delay) { continue; }
-        if (t < p.delay + 60) { p.vx = 0; p.vy = 0; }
-        if (t > p.delay + 2200) p.delay = undefined;
-      }
-      const dx = p.x - ptr.x, dy = p.y - ptr.y, d2 = dx * dx + dy * dy;
-      if (ptr.active && d2 < R2) {
-        const d = Math.sqrt(d2) || 1, f = (1 - d / R) ** 2 * force * 6;
-        p.vx += (dx / d) * f; p.vy += (dy / d) * f;
-        p.glow = Math.min(1, p.glow + 0.35);
-        if (++p.tick % 4 === 0) p.ch = p.lvl > 3 ? SCRAMBLE[(Math.random() * SCRAMBLE.length) | 0] : p.base;
-      } else {
-        p.glow *= 0.94;
-        if (p.ch !== p.base && p.glow < 0.15) p.ch = p.base;
-      }
-      p.vx += (p.hx - p.x) * 0.055; p.vy += (p.hy - p.y) * 0.055;
-      p.vx *= 0.84; p.vy *= 0.84;
-      p.x += p.vx; p.y += p.vy;
-      let lvl = p.lvl;
-      if (!reduce) { const w = Math.abs(p.hx + p.hy - wave); if (w < 26) lvl = Math.min(8, lvl + (w < 12 ? 3 : 1)); }
-      if (p.glow > 0.08) lvl = Math.min(8, lvl + Math.ceil(p.glow * 4));
-      const col = COLORS[lvl];
-      if (col !== lastColor) { ctx.fillStyle = col; lastColor = col; }
-      ctx.fillText(p.ch, p.x, p.y);
-    }
-  }
-
-  function setPtr(e) {
-    const r = canvas.getBoundingClientRect();
-    ptr.x = e.clientX - r.left; ptr.y = e.clientY - r.top; ptr.active = true;
-    if (hint) hint.style.opacity = 0;
-  }
-  canvas.addEventListener('pointermove', setPtr);
-  canvas.addEventListener('pointerdown', e => { ptr.down = true; setPtr(e); });
-  addEventListener('pointerup', () => { ptr.down = false; });
-  canvas.addEventListener('pointerleave', () => { ptr.active = false; ptr.down = false; ptr.x = ptr.y = -9999; });
-  addEventListener('resize', () => cols && layout());
-  new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(canvas);
-
-  fetch('assets/portrait.json').then(r => r.json()).then(d => (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => init(d)));
-
-  // terminal typing
-  const lines = ['whoami', 'cat stack.txt', 'ls projects/', 'echo $MISSION'];
-  const el = document.getElementById('typed');
-  if (reduce) { el.textContent = lines[0]; } else {
-    let li = 0, ci = 0, del = false;
-    (function type() {
-      const s = lines[li];
-      if (!del) { el.textContent = s.slice(0, ++ci); if (ci === s.length) { del = true; return setTimeout(type, 1600); } }
-      else { el.textContent = s.slice(0, --ci); if (ci === 0) { del = false; li = (li + 1) % lines.length; } }
-      setTimeout(type, del ? 35 : 85);
-    })();
-  }
-
-  // reveal on scroll
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12 });
-  document.querySelectorAll('.reveal').forEach(n => io.observe(n));
-})();
-</script>
+<div id="load" role="status" aria-label="Loading"><b>MOHAMED AHMED</b><div><i></i></div><button id="enter" type="button" hidden>Enter</button></div>
+<script>document.fonts.load("800 40px 'Big Shoulders Display'").catch(() => {}).then(() => document.querySelector('#load b')?.classList.add('on')); loading.step(.12);</script>
+<header><a href="#" data-go="0">Mohamed Ahmed</a><nav aria-label="Sections"><a href="#skills" data-go="skills">Skills</a><a href="#projects" data-go="projects">Projects</a><a href="#mind" data-go="mind">About</a><a href="#contact" data-go="contact">Contact</a><a class="cv" href="assets/Mohamed-Ahmed-Fawzy-CV.pdf" target="_blank" rel="noopener">CV</a></nav><div id="bar" aria-hidden="true"></div></header>
+<div id="dip" aria-hidden="true"></div>
+<main id="road"><div id="stage">
+  <div id="glow" aria-hidden="true"></div>
+  <h1><span>MOHAMED</span> <span>AHMED</span></h1>
+  <canvas id="c" role="img" aria-label="Interactive 3D portrait of Mohamed Ahmed"></canvas>
+  <div id="shades" aria-hidden="true"><div id="shade"></div><div id="shadeR"></div></div>
+  <div id="words"></div>
+  <button id="sound" type="button" aria-pressed="false" aria-label="Turn the sound on"><i></i><i></i><i></i><i></i><span>Sound</span></button>
+</div></main>
+<script type="module" src="./journey.js?v=38"></script>
 </body>
 </html>
