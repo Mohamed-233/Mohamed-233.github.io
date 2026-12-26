@@ -29,19 +29,19 @@
   history.scrollRestoration = 'manual'; document.documentElement.classList.add('wait'); window.loading = { at: 0, step(x) { if (x <= this.at) return; this.at = x; const i = document.querySelector('#load i'); if (i) i.style.transform = `scaleX(${x})`; }, end() { document.documentElement.classList.remove('wait'); setTimeout(() => document.getElementById('load')?.remove(), 1200); } };
 </script>
 <link rel="preload" href="./fonts/Alexandria-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./journey.css?v=38">
-<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","./journey.js":"./journey.js?v=38","./portrait.js":"./portrait.js?v=38","./net.js":"./net.js?v=38","./watch.js":"./watch.js?v=38","./worlds.js":"./worlds.js?v=38","./movement.js":"./movement.js?v=38","./merge.js":"./merge.js?v=38","./finale.js":"./finale.js?v=38","./contact.js":"./contact.js?v=38","./mind.js":"./mind.js?v=38","./sound.js":"./sound.js?v=38"}}</script>
+<link rel="stylesheet" href="./journey.css?v=39">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","./journey.js":"./journey.js?v=39","./portrait.js":"./portrait.js?v=39","./net.js":"./net.js?v=39","./watch.js":"./watch.js?v=39","./worlds.js":"./worlds.js?v=39","./movement.js":"./movement.js?v=39","./merge.js":"./merge.js?v=39","./finale.js":"./finale.js?v=39","./contact.js":"./contact.js?v=39","./mind.js":"./mind.js?v=39","./sound.js":"./sound.js?v=39"}}</script>
 <link rel="modulepreload" href="./vendor/three.module.min.js">
-<link rel="modulepreload" href="./journey.js?v=38">
-<link rel="modulepreload" href="./portrait.js?v=38">
-<link rel="modulepreload" href="./net.js?v=38">
-<link rel="modulepreload" href="./watch.js?v=38">
-<link rel="modulepreload" href="./worlds.js?v=38">
-<link rel="modulepreload" href="./movement.js?v=38">
-<link rel="modulepreload" href="./merge.js?v=38">
-<link rel="modulepreload" href="./finale.js?v=38">
-<link rel="modulepreload" href="./contact.js?v=38">
-<link rel="modulepreload" href="./mind.js?v=38">
+<link rel="modulepreload" href="./journey.js?v=39">
+<link rel="modulepreload" href="./portrait.js?v=39">
+<link rel="modulepreload" href="./net.js?v=39">
+<link rel="modulepreload" href="./watch.js?v=39">
+<link rel="modulepreload" href="./worlds.js?v=39">
+<link rel="modulepreload" href="./movement.js?v=39">
+<link rel="modulepreload" href="./merge.js?v=39">
+<link rel="modulepreload" href="./finale.js?v=39">
+<link rel="modulepreload" href="./contact.js?v=39">
+<link rel="modulepreload" href="./mind.js?v=39">
 <link rel="preload" href="./assets/me3d-depth.bin" as="fetch" crossorigin>
 <link rel="preload" href="./assets/head-back.bin" as="fetch" crossorigin>
 <script>
@@ -62,6 +62,6 @@
   <div id="words"></div>
   <button id="sound" type="button" aria-pressed="false" aria-label="Turn the sound on"><i></i><i></i><i></i><i></i><span>Sound</span></button>
 </div></main>
-<script type="module" src="./journey.js?v=38"></script>
+<script type="module" src="./journey.js?v=39"></script>
 </body>
 </html>
